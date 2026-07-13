@@ -1,0 +1,105 @@
+@font-face {
+    font-family: "gandom-en";
+    src: url("../fonts/en/Gandom.woff2");
+    src: url("../fonts/en/Gandom.woff");
+    src: url("../fonts/en/Gandom.ttf");
+
+}
+
+@font-face {
+    font-family: "shabnam-en";
+    src: url("../fonts/en/Shabnam.woff2");
+    src: url("../fonts/en/Shabnam.woff");
+    src: url("../fonts/en/Shabnam.ttf");
+
+}
+
+@font-face {
+    font-family: "arial";
+    src: url("../fonts/en/arial.ttf");
+}
+
+@font-face {
+    font-family: "calibri";
+    src: url("../fonts/en/CALIBRI.ttf");
+}
+
+@font-face {
+    font-family: "nimbus";
+    src: url("../fonts/en/Nimbus.ttf");
+}
+
+@font-face {
+    font-family: "gandom-fa";
+    src: url("../fonts/fa/Gandom.woff2");
+    src: url("../fonts/fa/Gandom.woff");
+    src: url("../fonts/fa/Gandom.ttf");
+}
+
+@font-face {
+    font-family: "";
+    src: url("../fonts/fa/Gandom.woff2");
+    src: url("../fonts/fa/Gandom.woff");
+    src: url("../fonts/fa/Gandom.ttf");
+}
+
+@font-face {
+    font-family: "iranianSans";
+    src: url("../fonts/fa/IranianSans.ttf");
+}
+
+@font-face {
+    font-family: "byekan";
+    src: url("../fonts/fa/BYekan.ttf");
+}
+
+@font-face {
+    font-family: "shabnam-fa";
+    src: url("../fonts/fa/Shabnam.woff2");
+    src: url("../fonts/fa/Shabnam.woff");
+    src: url("../fonts/fa/Shabnam.ttf");
+
+}
+
+@font-face {
+    font-family: "lalezar";
+    src: url("../fonts/fa/Lalezar.ttf");
+}
+
+
+html {
+    font-size: 100%;
+}
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    border-spacing: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: bold;
+    border: none;
+    outline: none;
+}
+
+:not(i) {
+    font-family: vazir;
+    color: black;
+}
+
+body {
+    background-color: var(--bg-main);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    padding: .5rem;
+}
+
+.continer {
+    background-color: var(--bg-card);
+}
